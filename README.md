@@ -15,9 +15,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/santhoshikm/Leetcode/tree/master/0013-roman-to-integer) |
+| [0392-is-subsequence](https://github.com/santhoshikm/Leetcode/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/santhoshikm/Leetcode/tree/master/1768-merge-strings-alternately) |
 ## Two Pointers
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/santhoshikm/Leetcode/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/santhoshikm/Leetcode/tree/master/1768-merge-strings-alternately) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/santhoshikm/Leetcode/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
