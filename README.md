@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/santhoshikm/Leetcode/tree/master/0013-roman-to-integer) |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/santhoshikm/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 ## Math
 |  |
 | ------- |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/santhoshikm/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/santhoshikm/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/santhoshikm/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/santhoshikm/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/santhoshikm/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/santhoshikm/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/santhoshikm/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/santhoshikm/Leetcode/tree/master/0204-count-primes) |
+## Counting
+|  |
+| ------- |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/santhoshikm/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 <!---LeetCode Topics End-->
