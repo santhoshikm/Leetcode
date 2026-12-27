@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/santhoshikm/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/santhoshikm/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/santhoshikm/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3894-traffic-signal-color](https://github.com/santhoshikm/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/santhoshikm/Leetcode/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/santhoshikm/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [3136-valid-word](https://github.com/santhoshikm/Leetcode/tree/master/3136-valid-word) |
+| [3894-traffic-signal-color](https://github.com/santhoshikm/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -93,4 +95,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/santhoshikm/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/santhoshikm/Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
