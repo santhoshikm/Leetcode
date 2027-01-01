@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/santhoshikm/Leetcode/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/santhoshikm/Leetcode/tree/master/0169-majority-element) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/santhoshikm/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/santhoshikm/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3731-find-missing-elements](https://github.com/santhoshikm/Leetcode/tree/master/3731-find-missing-elements) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/santhoshikm/Leetcode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/santhoshikm/Leetcode/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/santhoshikm/Leetcode/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/santhoshikm/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/santhoshikm/Leetcode/tree/master/0169-majority-element) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/santhoshikm/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [3731-find-missing-elements](https://github.com/santhoshikm/Leetcode/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/santhoshikm/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/santhoshikm/Leetcode/tree/master/0169-majority-element) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/santhoshikm/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 ## Simulation
 |  |
@@ -134,4 +138,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/santhoshikm/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/santhoshikm/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/santhoshikm/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
